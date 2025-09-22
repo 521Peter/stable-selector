@@ -1,0 +1,38 @@
+{
+  "name": "@guang-hui/stable-selector",
+  "version": "1.0.0",
+  "main": "dist/monitor.js",
+  "module": "dist/monitor.esm.js",
+  "types": "./dist/webEyeSDK.d.ts",
+  "scripts": {
+    "dev": "rollup -c -w",
+    "build": "rollup -c",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepublishOnly": "node increment-version.js && npm run build"
+  },
+  "buildOptions": {
+    "name": "monitor"
+  },
+  "keywords": [
+    "eye",
+    "sdk",
+    "前端监控"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "mini版的前端监控sdk",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^22.0.1",
+    "@rollup/plugin-node-resolve": "^13.3.0",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^8.3.4",
+    "rollup": "^4.40.0",
+    "tslib": "^2.4.0"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "error-stack-parser": "^2.1.4",
+    "express": "^5.1.0"
+  }
+}

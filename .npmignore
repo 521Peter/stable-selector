@@ -1,0 +1,9 @@
+src/
+node_modules/
+*.test.js
+rollup.config.js
+test
+demo
+.gitignore
+tsconfig.json
+.vscode
